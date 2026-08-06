@@ -1,0 +1,260 @@
+/**
+ * SR AI Agent Widget
+ * Version: 1.0.1
+ */
+
+/* ==========================
+   Floating Widget
+========================== */
+
+#sr-ai-widget{
+    position:fixed !important;
+    right:20px !important;
+    bottom:20px !important;
+    left:auto !important;
+
+    z-index:999999;
+
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+
+/* ==========================
+   Open Button
+========================== */
+
+#sr-ai-widget-button {
+    background: linear-gradient(135deg, #673DE6, #8B5CF6);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    padding: 14px 22px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(103, 61, 230, 0.30);
+    transition: all 0.3s ease;
+}
+
+#sr-ai-widget-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(103, 61, 230, 0.40);
+}
+
+
+/* ==========================
+   Chat Box
+========================== */
+
+#sr-ai-widget-box{
+
+    display:none;
+
+    width:340px;
+    max-width:340px;
+
+    background:#fff;
+
+    border:1px solid #ddd;
+    border-radius:8px;
+
+    overflow:hidden;
+
+    margin-bottom:10px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.15);
+
+}
+
+
+/* ==========================
+   Header
+========================== */
+
+.sr-ai-widget-header {
+    background: linear-gradient(135deg, #673DE6, #8B5CF6);
+    color: #ffffff;
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    font-size: 18px;
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 4px 12px rgba(103, 61, 230, 0.25);
+}
+
+
+/* ==========================
+   Close Button
+========================== */
+
+#sr-ai-widget-close {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+
+/* ==========================
+   Messages
+========================== */
+
+#sr-ai-widget-messages{
+
+    height:320px;
+
+    overflow-y:auto;
+
+    padding:15px;
+
+    background:#fff;
+
+}
+
+
+.sr-ai-message{
+
+    margin-bottom:12px;
+
+    line-height:1.6;
+
+    word-break:break-word;
+
+}
+
+
+/* ==========================
+   Footer
+========================== */
+
+.sr-ai-widget-footer{
+
+    border-top:1px solid #eee;
+
+    padding:10px;
+
+}
+
+
+#sr-ai-widget-input{
+
+    width:100%;
+
+    box-sizing:border-box;
+
+    resize:none;
+
+    padding:10px;
+
+    margin-bottom:10px;
+
+}
+
+
+#sr-ai-widget-send {
+    width: 100%;
+    background: linear-gradient(135deg, #673DE6, #8B5CF6);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(103, 61, 230, 0.25);
+}
+
+#sr-ai-widget-send:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+#sr-ai-widget-send:disabled {
+    background: linear-gradient(135deg, #673DE6, #8B5CF6);
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+
+/* ==========================
+   Mobile
+========================== */
+
+@media only screen and (max-width:768px){
+
+    #sr-ai-widget{
+
+        position:fixed !important;
+
+        right:15px !important;
+
+        left:auto !important;
+
+        bottom:15px !important;
+
+    }
+
+    #sr-ai-widget-box{
+
+        width:320px;
+
+        max-width:calc(100vw - 30px);
+
+    }
+
+}
+
+
+
+
+/* ==========================
+   AI Typing Animation
+========================== */
+
+.sr-ai-typing{
+    display:inline-flex;
+    align-items:center;
+    gap:5px;
+    margin-left:6px;
+}
+
+.sr-ai-typing span{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#673DE6;
+    animation:srTyping .8s infinite ease-in-out;
+}
+
+.sr-ai-typing span:nth-child(2){
+    animation-delay:.15s;
+}
+
+.sr-ai-typing span:nth-child(3){
+    animation-delay:.3s;
+}
+
+@keyframes srTyping{
+
+    0%{
+        transform:translateY(0);
+        opacity:.3;
+    }
+
+    50%{
+        transform:translateY(-6px);
+        opacity:1;
+    }
+
+    100%{
+        transform:translateY(0);
+        opacity:.3;
+    }
+
+}
+
+

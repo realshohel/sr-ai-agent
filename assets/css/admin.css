@@ -1,0 +1,138 @@
+/**
+ * SR AI Agent - Admin Styles
+ * Version: 1.0.1
+ */
+
+/* ==========================
+   Main Container
+========================== */
+
+.sr-ai-agent-admin {
+    max-width: 900px;
+    margin-top: 20px;
+    background: #ffffff;
+    padding: 30px;
+    border: 1px solid #dcdcde;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+/* ==========================
+   Header
+========================== */
+
+.sr-ai-agent-admin h1 {
+    margin: 0;
+    padding: 0;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.sr-ai-agent-admin .wp-header-end {
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+/* ==========================
+   Form Table
+========================== */
+
+.sr-ai-agent-admin .form-table th {
+    width: 180px;
+    font-weight: 600;
+    padding-top: 18px;
+}
+
+.sr-ai-agent-admin .form-table td {
+    padding-top: 15px;
+}
+
+/* ==========================
+   Inputs
+========================== */
+
+.sr-ai-agent-admin input[type="text"],
+.sr-ai-agent-admin input[type="password"],
+.sr-ai-agent-admin select {
+
+    width: 100%;
+    max-width: 500px;
+    height: 42px;
+    border-radius: 6px;
+    border: 1px solid #c3c4c7;
+    padding: 0 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Focus */
+
+.sr-ai-agent-admin input:focus,
+.sr-ai-agent-admin select:focus {
+
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+/* ==========================
+   API Key Row
+========================== */
+
+.sr-ai-agent-admin td {
+
+    position: relative;
+}
+
+#toggle-api-key {
+
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+/* ==========================
+   Submit Button
+========================== */
+
+.sr-ai-agent-admin .button-primary {
+
+    min-width: 160px;
+    height: 42px;
+    font-size: 14px;
+}
+
+/* ==========================
+   Status
+========================== */
+
+.sr-ai-agent-admin span {
+
+    color: #2271b1;
+    font-weight: 600;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width: 782px) {
+
+    .sr-ai-agent-admin {
+
+        padding: 20px;
+    }
+
+    .sr-ai-agent-admin input[type="text"],
+    .sr-ai-agent-admin input[type="password"],
+    .sr-ai-agent-admin select {
+
+        max-width: 100%;
+    }
+
+    #toggle-api-key {
+
+        margin-top: 10px;
+        margin-left: 0;
+        display: inline-block;
+    }
+
+}
